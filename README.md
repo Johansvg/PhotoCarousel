@@ -7,7 +7,6 @@ A custom macOS widget that cycles through your selected photos like a carousel. 
 - **Photo Selection**: Pick up to 50 photos from your library
 - **Custom Interval**: Choose how fast the carousel rotates (5 sec to 1 hour)
 - **Multiple Widget Sizes**: Small, Medium, and Large
-- **Photo Counter**: Shows current/total in the corner
 - **Auto Cycle**: Photos loop continuously
 
 ## Requirements
