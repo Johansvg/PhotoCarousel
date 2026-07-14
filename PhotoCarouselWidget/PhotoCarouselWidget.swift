@@ -84,23 +84,7 @@ struct PhotoCarouselWidgetEntryView: View {
                     }
                 }
 
-                VStack {
-                    Spacer()
-                    HStack {
-                        Spacer()
-                        if entry.totalPhotos > 1 {
-                            Text("\(entry.photoIndex + 1)/\(entry.totalPhotos)")
-                                .font(.caption2)
-                                .fontWeight(.semibold)
-                                .foregroundColor(.white)
-                                .padding(.horizontal, 8)
-                                .padding(.vertical, 4)
-                                .background(.black.opacity(0.5))
-                                .clipShape(Capsule())
-                                .padding(8)
-                        }
-                    }
-                }
+
             }
         }
     }
