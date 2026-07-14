@@ -22,7 +22,7 @@ A custom macOS widget that cycles through your selected photos like a carousel. 
 ### Step 1: Clone the repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/PhotoCarousel.git
+git clone https://github.com/Johansvg/PhotoCarousel.git
 cd PhotoCarousel
 ```
 
